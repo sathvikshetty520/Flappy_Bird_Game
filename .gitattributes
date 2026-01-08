@@ -1,0 +1,7 @@
+# Auto detect text files and normalize to LF
+* text=auto
+
+# Keep Unity asset/meta files with CRLF
+*.asset text eol=crlf
+*.meta text eol=crlf
+*.mat text eol=crlf
